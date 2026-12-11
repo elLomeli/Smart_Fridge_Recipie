@@ -1,5 +1,10 @@
 # Smart Fridge Recipes
 
+![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-DD2C00?logo=firebase&logoColor=white)
+![Android](https://img.shields.io/badge/Android-6.0%2B%20(API%2023)-34A853?logo=android&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-Bluetooth-E7352C?logo=espressif&logoColor=white)
+
 Aplicación Android en Java, desarrollada como **proyecto de titulación** (Tecnólogo en Desarrollo de Software, CETI). Controla el inventario de alimentos de la cocina, avisa antes de que algo caduque y sugiere recetas con lo que ya tienes para desperdiciar menos.
 
 ## Funciones
